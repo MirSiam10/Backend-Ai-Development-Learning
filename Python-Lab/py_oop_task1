@@ -1,0 +1,62 @@
+
+class Student:
+    def __init__(self, name, marks):
+        self.name = name
+        self.marks = marks
+
+    def show(self):
+        if self.marks >= 40:
+            print(self.name, "- Pass")
+        else:
+            print(self.name, "- Fail")
+student1 = Student("Siam", 85)
+student2 = Student("Ratul", 35)
+student3 = Student("Arnob", 60)
+
+student1.show()
+student2.show()
+student3.show()
+# --------------------------------------------------------------------------------
+class Rectangle:
+    def __init__(self, length, width):
+        self.length = length
+        self.width = width
+    def area(self):
+        return self.length * self.width
+    def perimeter(self):
+        return 2 * (self.length + self.width)
+rectangle1 = Rectangle(10, 5)
+rectangle2 = Rectangle(8, 4)
+print("Rectangle 1")
+print("Area:", rectangle1.area())
+print("Perimeter:", rectangle1.perimeter())
+print("\nRectangle 2")
+print("Area:", rectangle2.area())
+print("Perimeter:", rectangle2.perimeter())
+# --------------------------------------------------------------------------------
+class BankAccount:
+    def __init__(self, owner, balance=0):
+        self.owner = owner
+        self.balance = balance
+    def deposit(self, amount):
+        self.balance += amount
+        print("Deposited:", amount)
+
+    def withdraw(self, amount):
+        if amount > self.balance:
+            print("Insufficient balance")
+        else:
+            self.balance -= amount
+            print("Withdrawn:", amount)
+    def show_balance(self):
+        print(self.owner, "Balance:", self.balance)
+account1 = BankAccount("Siam", 5000)
+account2 = BankAccount("Ratul")
+account1.deposit(1000)
+account1.withdraw(2000)
+account1.show_balance()
+print()
+
+account2.deposit(500)
+account2.withdraw(800)
+account2.show_balance()
