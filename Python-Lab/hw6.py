@@ -1,4 +1,7 @@
 
+
+
+
 colors = {"red", "blue", "green", "red", "blue"}
 print("1. Colors:", colors)
 print("Type:", type(colors))

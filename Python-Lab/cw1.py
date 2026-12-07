@@ -51,10 +51,10 @@
 
 
 students = {
-    "Rahim": "78",
-    "Salma": "92",
-    "Karim": "35",
-    "Nila": "64"
+    "Rahim": 78,
+    "Salma": 92,
+    "Karim": 35,
+    "Nila": 64
 }
 
 # PART 1: Print student marks and grades
@@ -96,4 +96,45 @@ average = total / len(students)
 print(f"Total Marks: {total}")
 print(f"Average Marks: {average}")
 print(f"Highest Marks: {max_marks} by {highest_student}")
+
+students = {
+    "Max" : 100,
+    "Neil": 78,
+    "Joe": 65,
+    "Bob": 85
+}
+
+print("Student Marks and Grades: ")
+
+for name, marks in students.items():
+    print(f"\n {name}: {marks}")
+
+    if int(marks) >=80:
+        print("Grade: A+")
+
+    elif int(marks)>=60:
+        print("Grade: B")
+    elif int(marks)>=40:
+        print("Grade: D")
+
+    else: print("Grade: F")
+
+total = 0
+max_marks = 0
+highest_student= ""    
+
+for name, marks in students.items():
+    total += int(marks)
+    if int(marks)>= max_marks:
+
+        max_marks = int(marks)
+        highest_student = name
+
+average = total / len(students)
+
+print(f"Total Marks : {total}")
+print(f"Average Marks : {average}")
+print(f"Highest Marks : {highest_student}")
+
+ 
 
