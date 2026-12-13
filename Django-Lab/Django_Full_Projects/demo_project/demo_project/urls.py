@@ -19,7 +19,8 @@ from django.urls import path, include  # type: ignore[import-untyped]
 from demo_app import views
 
 urlpatterns = [
-    path("demo_app/", include('demo_app.urls')),
     path("", views.index, name="index"),
-    path('admin/', admin.site.urls),
+    path("help/", views.help, name="help"),
+    path("demo_app/", include("demo_app.urls")),
+    path("admin/", admin.site.urls),
 ]
